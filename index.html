@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services</title>
+  <style>
+    /* 🌿 Global Styles */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #00bfa5, #ff6f61);
+      color: white;
+      border-bottom-left-radius: 60px;
+      border-bottom-right-radius: 60px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    /* 🌸 Services Section */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #fff8f3;
+      border-radius: 20px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      padding: 30px;
+      transition: all 0.3s ease;
+      border-top: 6px solid #ff6f61;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 22px rgba(0,0,0,0.15);
+      background: #fff0ea;
+    }
+
+    .icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #00bfa5;
+    }
+
+    .card h2 {
+      color: #ff6f61;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    /* 🌻 Responsive Layouts */
+    @media (max-width: 900px) {
+      .services {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .services {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        margin: 30px auto;
+      }
+
+      .card {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Our Services 🌟</h1>
+    <p>We bring creativity and technology together to build your digital success.</p>
+  </header>
+
+  <section class="services">
+    <div class="card">
+      <div class="icon">💻</div>
+      <h2>Web Development</h2>
+      <p>From concept to launch, we create fast, responsive, and user-friendly websites that make your brand shine.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎨</div>
+      <h2>UI/UX Design</h2>
+      <p>We design intuitive and beautiful interfaces that provide seamless user experiences on any device.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📱</div>
+      <h2>App Development</h2>
+      <p>Our team builds scalable and secure mobile applications that help you reach your audience anywhere, anytime.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🚀</div>
+      <h2>Digital Marketing</h2>
+      <p>Grow your brand online with targeted campaigns, SEO strategies, and content that converts clicks into customers.</p>
+    </div>
+  </section>
+
+</body>
+</html>
